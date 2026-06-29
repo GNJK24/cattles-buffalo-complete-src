@@ -1,0 +1,8 @@
+!pip install roboflow
+
+from roboflow import Roboflow
+rf = Roboflow(api_key="mU2ohPVZrgs7vFOY7o47")
+project = rf.workspace("innovatus-avvxk").project("cattel_and_baffelo")
+version = project.version(2)
+dataset = version.download("yolov8")
+                

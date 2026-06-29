@@ -1,0 +1,24 @@
+names:
+- bhadawari_buffalo
+- brown-swiss_cattle
+- gir_cattle
+- hariana_cattle
+- hf_cattle
+- jafarabadi_buffalo
+- jersey_cattle
+- mehsana_buffalo
+- murrah_buffalo
+- rathi_cattle
+- red_sindhi
+- sahiwal_cattle
+- tharparkar_cattle
+nc: 13
+roboflow:
+  license: CC BY 4.0
+  project: cattel_and_baffelo
+  url: https://universe.roboflow.com/innovatus-avvxk/cattel_and_baffelo/dataset/2
+  version: 2
+  workspace: innovatus-avvxk
+test: ../test/images
+train: ../train/images
+val: ../valid/images
